@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Captain Youssef - متابعة التطور</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="brand-box">
+            <div class="captain-badge">
+                <span class="crown-icon">👑</span>
+                <span class="captain-name">Captain Youssef</span>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="exercises.html">مكتبة التمارين</a>
+            <a href="schedule.html">جدول الأسبوع</a>
+            <a href="diet.html">الدايت</a>
+            <a href="progress.html" class="active">التطور</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card stats-grid">
+            <div class="stat-box">
+                <span>إجمالي التمارين المسجلة</span>
+                <strong id="totalWorkoutsCount">0</strong>
+                <small>جلسة/تمرين</small>
+            </div>
+            <div class="stat-box">
+                <span>آخر وزن مسجل</span>
+                <strong id="latestWeight">--</strong>
+                <small>كيلوجرام</small>
+            </div>
+        </section>
+
+        <!-- حاسبة BMI -->
+        <section class="card">
+            <h2>📏 حاسبة مؤشر كتلة الجسم (BMI)</h2>
+            <div class="form-grid">
+                <input type="number" id="bmiWeight" placeholder="الوزن بالكجم" min="20" step="0.1" />
+                <input type="number" id="bmiHeight" placeholder="الطول بالسنتيمتر (مثلاً 175)" min="100" max="250" />
+                <button class="btn-primary full-width" onclick="calculateBMI()">احسب المؤشر</button>
+            </div>
+            <p id="bmiResult" class="bmi-output"></p>
+        </section>
+
+        <section class="card">
+            <h2>⚖️ تسجيل قراءة وزن وملاحظة</h2>
+            <form id="progressForm" class="form-grid">
+                <input type="number" id="bodyWeight" placeholder="الوزن الحالي بالكجم" min="20" max="300" step="0.1"
+                    required />
+                <input type="text" id="progressNote" placeholder="ملاحظة (مثلاً: زيادة وزن البنش أو تطور البلانك)"
+                    required />
+                <button type="submit" class="btn-primary full-width">+ حفظ القراءة</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="card-header">
+                <h2>🗂️ سجل الأوزان والملاحظات</h2>
+                <button class="btn-danger btn-sm" onclick="clearProgress()">مسح السجل</button>
+            </div>
+            <div id="progressList" class="list-container"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

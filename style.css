@@ -1,0 +1,372 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b1120;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+/* شريط التنقل واسم الكابتن بالتاج */
+.navbar {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    padding: 0.9rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border-bottom: 2px solid #eab308;
+}
+
+.captain-badge {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.1;
+}
+
+.crown-icon {
+    font-size: 1.5rem;
+    filter: drop-shadow(0 0 6px rgba(234, 179, 8, 0.7));
+    animation: floatCrown 2.5s ease-in-out infinite;
+}
+
+.captain-name {
+    font-size: 1.35rem;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    background: linear-gradient(90deg, #facc15, #f59e0b, #fde047);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@keyframes floatCrown {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-3px);
+    }
+}
+
+.navbar nav {
+    display: flex;
+    gap: 0.45rem;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 0.45rem 0.85rem;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+
+.navbar a.active,
+.navbar a:hover {
+    background-color: #eab308;
+    color: #0f172a;
+}
+
+/* بانر الترحيب في الرئيسية */
+.hero-banner {
+    background: radial-gradient(circle at top, #1e293b 0%, #0f172a 100%);
+    border: 1px solid #eab308;
+    border-radius: 16px;
+    padding: 1.75rem 1rem;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(234, 179, 8, 0.12);
+}
+
+.hero-crown {
+    font-size: 2.8rem;
+    margin-bottom: -0.3rem;
+    filter: drop-shadow(0 0 10px rgba(250, 204, 21, 0.8));
+}
+
+.hero-title {
+    font-size: 2.1rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #fde047, #eab308, #f59e0b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.35rem;
+}
+
+.hero-subtitle {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+}
+
+.container {
+    max-width: 960px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.card {
+    background-color: #1e293b;
+    padding: 1.25rem;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.card h2 {
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+    color: #f8fafc;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.card-header h2 {
+    margin-bottom: 0;
+}
+
+.timer-card {
+    text-align: center;
+}
+
+.timer-display {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #22c55e;
+    margin: 0.5rem 0 1rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.timer-presets,
+.timer-controls,
+.filter-bar,
+.quick-meals {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 0.75rem;
+}
+
+.search-input {
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.75rem;
+}
+
+input,
+select {
+    background-color: #0f172a;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 0.75rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #eab308;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    padding: 0.65rem 1.1rem;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.92rem;
+    transition: 0.2s;
+    background-color: #334155;
+    color: #f8fafc;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.btn-primary {
+    background-color: #eab308;
+    color: #0f172a;
+}
+
+.btn-secondary {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+.btn-danger {
+    background-color: #ef4444;
+    color: #fff;
+}
+
+.btn-sm {
+    padding: 0.35rem 0.75rem;
+    font-size: 0.85rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    text-align: center;
+}
+
+.stat-box {
+    background-color: #0f172a;
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid #334155;
+}
+
+.stat-box span {
+    display: block;
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+.stat-box strong {
+    display: block;
+    font-size: 2rem;
+    color: #22c55e;
+    margin: 0.25rem 0;
+}
+
+.stat-box small {
+    color: #cbd5e1;
+}
+
+.progress-track {
+    width: 100%;
+    height: 10px;
+    background-color: #1e293b;
+    border-radius: 999px;
+    margin-top: 0.6rem;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background-color: #eab308;
+    transition: width 0.3s ease;
+}
+
+.protein-fill {
+    background-color: #22c55e;
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+}
+
+.exercise-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s;
+}
+
+.exercise-card:hover {
+    transform: translateY(-4px);
+    border-color: #eab308;
+}
+
+.exercise-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background-color: #0f172a;
+}
+
+.exercise-body {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.exercise-body h3 {
+    font-size: 1.05rem;
+    color: #facc15;
+}
+
+.exercise-body p {
+    font-size: 0.88rem;
+    color: #cbd5e1;
+}
+
+.list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.list-item {
+    background-color: #0f172a;
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.list-item-info strong {
+    display: block;
+    color: #facc15;
+    font-size: 1rem;
+}
+
+.list-item-info span {
+    font-size: 0.88rem;
+    color: #cbd5e1;
+}
+
+.bmi-output {
+    margin-top: 0.85rem;
+    font-weight: bold;
+    color: #facc15;
+    text-align: center;
+}
+
+.empty-msg {
+    text-align: center;
+    color: #64748b;
+    padding: 1rem;
+}

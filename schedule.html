@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Captain Youssef - جدول الأسبوع</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="brand-box">
+            <div class="captain-badge">
+                <span class="crown-icon">👑</span>
+                <span class="captain-name">Captain Youssef</span>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="exercises.html">مكتبة التمارين</a>
+            <a href="schedule.html" class="active">جدول الأسبوع</a>
+            <a href="diet.html">الدايت</a>
+            <a href="progress.html">التطور</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>📅 خطة أيام التمرين الأسبوعية</h2>
+            <form id="scheduleForm" class="form-grid">
+                <select id="daySelect">
+                    <option value="السبت">السبت</option>
+                    <option value="الأحد">الأحد</option>
+                    <option value="الاثنين">الاثنين</option>
+                    <option value="الثلاثاء">الثلاثاء</option>
+                    <option value="الأربعاء">الأربعاء</option>
+                    <option value="الخميس">الخميس</option>
+                    <option value="الجمعة">الجمعة</option>
+                </select>
+                <input type="text" id="dayFocus" placeholder="عضلة اليوم (مثلاً: صدر + تراي، أو راحة)" required />
+                <button type="submit" class="btn-primary full-width">+ حفظ في الجدول</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="card-header">
+                <h2>🗓️ جدولك الأسبوعي</h2>
+                <button class="btn-danger btn-sm" onclick="clearSchedule()">مسح الجدول</button>
+            </div>
+            <div id="scheduleList" class="list-container"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

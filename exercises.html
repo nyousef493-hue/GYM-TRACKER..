@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Captain Youssef - مكتبة التمارين</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="brand-box">
+            <div class="captain-badge">
+                <span class="crown-icon">👑</span>
+                <span class="captain-name">Captain Youssef</span>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="exercises.html" class="active">مكتبة التمارين</a>
+            <a href="schedule.html">جدول الأسبوع</a>
+            <a href="diet.html">الدايت</a>
+            <a href="progress.html">التطور</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>🔍 ابحث أو صفّي حسب العضلة</h2>
+            <input type="text" id="exerciseSearch" class="full-width search-input"
+                placeholder="اكتب اسم التمرين للبحث السريع..." onkeyup="searchExercises()" />
+            <div class="filter-bar">
+                <button class="btn-primary btn-sm" onclick="filterExercises('الكل')">الكل</button>
+                <button class="btn-sm" onclick="filterExercises('الصدر')">الصدر</button>
+                <button class="btn-sm" onclick="filterExercises('الظهر')">الظهر</button>
+                <button class="btn-sm" onclick="filterExercises('الكتف')">الكتف</button>
+                <button class="btn-sm" onclick="filterExercises('الباي والتراي')">باي وتراي</button>
+                <button class="btn-sm" onclick="filterExercises('الأرجل')">الأرجل</button>
+                <button class="btn-sm" onclick="filterExercises('البطن والبلانك')">بطن وبلانك</button>
+                <button class="btn-sm" onclick="filterExercises('كارديو ولياقة')">كارديو</button>
+            </div>
+        </section>
+
+        <section id="exerciseCatalog" class="catalog-grid"></section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
